@@ -5,6 +5,7 @@ Welcome to the kindoTest wiki. This project is a full-stack demo application spl
 For some reason, i did test with SQLite, but the programme is in postgress there is mismatch on that, that should be a fix. 
 Error handling, there could be more edges case, but since is just practice purpose, not spend too much time on the deep review.
 API version, I should really use v1 for example, but didn't bother at that point.
+It's not production ready to be honest.
 
 
 ## 🛠 1. Backend (FastAPI)
