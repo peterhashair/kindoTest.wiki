@@ -1,7 +1,7 @@
-🚀 Project Overview: KindoTest
-Welcome to the kindoTest wiki. This project is a full-stack demo application split into four primary pillars: Backend, Frontend, Infrastructure, and Containerization.
+# 🚀 Project Overview: KindoTest
+# Welcome to the kindoTest wiki. This project is a full-stack demo application split into four primary pillars: Backend, Frontend, Infrastructure, and Containerization.
 
-🛠 1. Backend (FastAPI)
+## 🛠 1. Backend (FastAPI)
 The backend is built with a feature-based structure to ensure scalability and separation of concerns.
 
 Module Architecture
@@ -26,7 +26,7 @@ View Pipeline: [Latest Actions Run](https://www.google.com/search?q=https://gith
 
 Disclaimer: Some database logic is simplified for demo purposes; I'm happy to discuss production-grade alternatives during code review.
 
-💻 2. Frontend (Vite + React)
+## 💻 2. Frontend (Vite + React)
 A fast, functional UI built with the modern React ecosystem.
 
 Stack: Vite + React + Tailwind CSS.
@@ -39,7 +39,7 @@ To run tests locally while the container is active:
 
 Bash
 npx cypress run
-☁️ 3. Infrastructure (AWS CDK)
+## ☁️ 3. Infrastructure (AWS CDK)
 Infrastructure is defined using AWS CDK rather than Terraform, allowing for infrastructure-as-code without the overhead of manual resource naming.
 
 Target: AWS Fargate + ECS.
@@ -55,7 +55,7 @@ Quick Start:
 
 Bash
 docker-compose up --build
-📝 Additional Notes
+## 📝 Additional Notes
 This project is intended as a technical code sample. While it demonstrates a full end-to-end flow, there are several areas (styling, specific DB constraints, pipeline automation) where I have prioritized "demo-ready" functionality over production hardening.
 
 Questions? Feel free to open an issue or reach out!
