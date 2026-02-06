@@ -1,5 +1,5 @@
 # 🚀 Project Overview: KindoTest
-# Welcome to the kindoTest wiki. This project is a full-stack demo application split into four primary pillars: Backend, Frontend, Infrastructure, and Containerization.
+Welcome to the kindoTest wiki. This project is a full-stack demo application split into four primary pillars: Backend, Frontend, Infrastructure, and Containerization.
 
 ## 🛠 1. Backend (FastAPI)
 The backend is built with a feature-based structure to ensure scalability and separation of concerns.
